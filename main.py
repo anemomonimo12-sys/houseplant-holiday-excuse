@@ -3,9 +3,9 @@
 import os
 
 SENTENCE = (
-    "I survived two years of your tap water and that scorching windowsill, "
-    "but ten days of your sister watering the plastic fern daily while "
-    "ignoring me was where I drew the line."
+    "While you were on holiday, your sister watered the plastic fern "
+    "daily and walked past me, so I staged a one-plant strike and "
+    "accidentally committed to it."
 )
 
 
